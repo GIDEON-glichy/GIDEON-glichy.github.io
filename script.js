@@ -35,12 +35,12 @@ document.addEventListener('DOMContentLoaded', () => {
   // 2. Dynamic Rotating Typewriter Effect
   if (dynamicTypedEl) {
     const phrases = [
-      'Industrial IoT Systems',
+      'Retail POS & Cloud SaaS',
+      'School Management Systems',
+      'Event QR Ticketing',
       'Enterprise ERP Platforms',
-      'AI & Mobile Applications',
-      'High-Throughput Backends',
-      'Automated Data Pipelines',
-      'Distributed Systems'
+      'Industrial IoT Systems',
+      'AI & Mobile Applications'
     ];
     let phraseIndex = 0;
     let charIndex = 0;

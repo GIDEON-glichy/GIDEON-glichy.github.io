@@ -813,6 +813,22 @@ button, input, textarea {
   background: linear-gradient(135deg, #312e81, #4338ca, #3b82f6);
 }
 
+.project-placeholder.maraka-pos {
+  background: linear-gradient(135deg, #0f172a, #1e40af, #0284c7);
+}
+
+.project-placeholder.elimusaas {
+  background: linear-gradient(135deg, #064e3b, #0f766e, #0ea5e9);
+}
+
+.project-placeholder.pulsetix {
+  background: linear-gradient(135deg, #3b0764, #7e22ce, #ec4899);
+}
+
+.project-placeholder.freshpress {
+  background: linear-gradient(135deg, #1e293b, #0369a1, #14b8a6);
+}
+
 .placeholder-icon {
   margin-bottom: 12px;
   opacity: 0.9;
